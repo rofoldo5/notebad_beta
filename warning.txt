@@ -1,0 +1,4 @@
+cambios en el frontend. "averiguar porque sale el undefined y como hacer que se vea el titulo
+*en contenido
+*cuando este listo pueda editar y eliminar sin ningun problema
+*mejorar el frontend
